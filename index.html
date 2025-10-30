@@ -11,7 +11,7 @@
   <!-- Header -->
   <header class="header">
     <div class="container">
-      <h1 class="logo">Eco Power Sole</h1>
+      <h1 class="logo">Eco Power Sole ⚡</h1>
       <nav class="nav">
         <a href="#about">About</a>
         <a href="#project">Project</a>
@@ -25,7 +25,7 @@
 
   <!-- Hero Section -->
   <section class="hero">
-    <div class="overlay"></div>
+    <canvas id="electric-bg"></canvas>
     <div class="content">
       <img src="img/ether-profile.jpg" alt="Ether" class="profile-pic">
       <h2>Eco Power Sole</h2>
@@ -38,9 +38,8 @@
   <section id="about" class="about">
     <div class="container">
       <h2>About the Innovator</h2>
-      <p>I’m <strong>Shashank Maurya (Ether)</strong>, a passionate Class 10 student of JNV Chandauli, deeply interested in science, innovation, and technology. 
-      I love converting imagination into practical solutions — from <em>Microbial Fuel Cell Lamps</em> to <em>Wastewater Treatment Systems</em>. 
-      My work focuses on sustainable, renewable, and accessible technology for everyday life. The Eco Power Sole is a step toward an energy-independent future — literally.</p>
+      <p>I’m <strong>Shashank Maurya (Ether)</strong>, a Class 10 student at JNV Chandauli with a passion for science, innovation, and energy research. 
+      The Eco Power Sole is my vision to turn every step into a source of renewable electricity — blending wearable tech with sustainable design.</p>
     </div>
   </section>
 
@@ -48,11 +47,9 @@
   <section id="project" class="project">
     <div class="container">
       <h2>Project Overview</h2>
-      <p>The <strong>Eco Power Sole</strong> is a wearable innovation that converts mechanical energy from human footsteps into electrical energy. 
-      Every time you walk, your kinetic energy — usually wasted — is captured and converted into electricity using embedded energy-generation units within the sole. 
-      This stored energy can power small devices like LEDs, sensors, or charge a mobile phone. It combines comfort, sustainability, and technology in one smart system.</p>
-      <p>This idea was born from observing the massive untapped energy in our daily movements. 
-      With millions of people walking every day, imagine a future where the energy from footsteps lights up entire streets or powers portable devices — a true renewable micro-grid on the move.</p>
+      <p>The <strong>Eco Power Sole</strong> converts walking motion into usable electricity using embedded piezoelectric sensors and hybrid microbial layers. 
+      Each step generates voltage that is stored in a rechargeable unit, capable of powering LEDs, sensors, or mobile devices. 
+      This innovation promotes self-sustained, portable power for daily use — a fusion of movement and green energy.</p>
     </div>
   </section>
 
@@ -60,30 +57,10 @@
   <section id="working" class="working">
     <div class="container">
       <h2>Working Principle</h2>
-      <p>The system works through a combination of <strong>piezoelectric materials</strong> and <strong>energy storage units</strong> placed within the shoe sole. 
-      When pressure is applied during walking, the piezoelectric plates generate voltage due to deformation. 
-      This electricity is collected through conductive wires and stored in a small capacitor or rechargeable battery embedded in the sole.</p>
-      <p>Advanced versions of this system also integrate <strong>Microbial Fuel Cell (MFC) layers</strong> that use organic matter and soil microbes to generate continuous low-level electricity, 
-      making it a hybrid design — mechanical and biological energy combined.</p>
       <ul>
-        <li>Step Pressure → Piezoelectric Conversion</li>
-        <li>Voltage Storage → Mini Battery/Capacitor</li>
-        <li>Power Output → USB Port or LED Indicator</li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- Components -->
-  <section class="components">
-    <div class="container">
-      <h2>Core Components</h2>
-      <ul>
-        <li>Piezoelectric Plates / Pressure Sensors</li>
-        <li>Conductive Copper Wires</li>
-        <li>Rechargeable Battery or Capacitor</li>
-        <li>Micro-Controller (Optional Monitoring)</li>
-        <li>Flexible Sole Material with Shock Absorption</li>
-        <li>LED Indicators and USB Output Port</li>
+        <li>Pressure from footsteps deforms piezoelectric elements, generating electric charge.</li>
+        <li>The charge is rectified and stored in capacitors or mini lithium cells.</li>
+        <li>Stored energy can then be used via USB ports or wireless transmission.</li>
       </ul>
     </div>
   </section>
@@ -93,7 +70,7 @@
     <div class="container">
       <h2>Gallery</h2>
       <div class="images">
-        <img src="img/sole1.jpg" alt="Prototype Image">
+        <img src="img/sole1.jpg" alt="Prototype">
         <img src="img/sole2.jpg" alt="Circuit Design">
         <img src="img/sole3.jpg" alt="Testing Phase">
       </div>
@@ -104,9 +81,9 @@
   <section id="downloads" class="downloads">
     <div class="container">
       <h2>Downloads</h2>
-      <p>Get the detailed documents for deeper understanding:</p>
-      <a href="project-report.pdf" target="_blank" class="btn">Download Full Project Report</a>
-      <a href="project-ppt.pdf" target="_blank" class="btn">Download Presentation</a>
+      <p>Access the full report and presentation:</p>
+      <a href="project-report.pdf" class="btn">Download Report</a>
+      <a href="project-ppt.pdf" class="btn">Download PPT</a>
     </div>
   </section>
 
@@ -115,13 +92,116 @@
     <div class="container">
       <h2>Contact</h2>
       <p>Email: <a href="mailto:shashankmaurya925@gmail.com">shashankmaurya925@gmail.com</a></p>
-      <p>School: Jawahar Navodaya Vidyalaya, Chandauli</p>
-      <p>Portfolio: <a href="https://shank376.github.io/Shashank-Portfolio-/" target="_blank">View My Portfolio</a></p>
+      <p>Portfolio: <a href="https://shank376.github.io/Shashank-Portfolio-/" target="_blank">View Portfolio</a></p>
     </div>
   </section>
 
   <footer>
-    <p>© 2025 Ether • Designed and Developed by Shashank Maurya</p>
+    <p>© 2025 Ether • Designed & Developed by Shashank Maurya</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eco Power Sole | Electricity-Generating Footwear</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <h1 class="logo">Eco Power Sole ⚡</h1>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#project">Project</a>
+        <a href="#working">Working</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#downloads">Downloads</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <canvas id="electric-bg"></canvas>
+    <div class="content">
+      <img src="img/ether-profile.jpg" alt="Ether" class="profile-pic">
+      <h2>Eco Power Sole</h2>
+      <p class="tagline">Walk, Generate, and Power the World</p>
+      <a href="#project" class="btn">Explore Project</a>
+    </div>
+  </section>
+
+  <!-- About Innovator -->
+  <section id="about" class="about">
+    <div class="container">
+      <h2>About the Innovator</h2>
+      <p>I’m <strong>Shashank Maurya (Ether)</strong>, a Class 10 student at JNV Chandauli with a passion for science, innovation, and energy research. 
+      The Eco Power Sole is my vision to turn every step into a source of renewable electricity — blending wearable tech with sustainable design.</p>
+    </div>
+  </section>
+
+  <!-- Project Overview -->
+  <section id="project" class="project">
+    <div class="container">
+      <h2>Project Overview</h2>
+      <p>The <strong>Eco Power Sole</strong> converts walking motion into usable electricity using embedded piezoelectric sensors and hybrid microbial layers. 
+      Each step generates voltage that is stored in a rechargeable unit, capable of powering LEDs, sensors, or mobile devices. 
+      This innovation promotes self-sustained, portable power for daily use — a fusion of movement and green energy.</p>
+    </div>
+  </section>
+
+  <!-- Working Principle -->
+  <section id="working" class="working">
+    <div class="container">
+      <h2>Working Principle</h2>
+      <ul>
+        <li>Pressure from footsteps deforms piezoelectric elements, generating electric charge.</li>
+        <li>The charge is rectified and stored in capacitors or mini lithium cells.</li>
+        <li>Stored energy can then be used via USB ports or wireless transmission.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery" class="gallery">
+    <div class="container">
+      <h2>Gallery</h2>
+      <div class="images">
+        <img src="img/sole1.jpg" alt="Prototype">
+        <img src="img/sole2.jpg" alt="Circuit Design">
+        <img src="img/sole3.jpg" alt="Testing Phase">
+      </div>
+    </div>
+  </section>
+
+  <!-- Downloads -->
+  <section id="downloads" class="downloads">
+    <div class="container">
+      <h2>Downloads</h2>
+      <p>Access the full report and presentation:</p>
+      <a href="project-report.pdf" class="btn">Download Report</a>
+      <a href="project-ppt.pdf" class="btn">Download PPT</a>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:shashankmaurya925@gmail.com">shashankmaurya925@gmail.com</a></p>
+      <p>Portfolio: <a href="https://shank376.github.io/Shashank-Portfolio-/" target="_blank">View Portfolio</a></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Ether • Designed & Developed by Shashank Maurya</p>
   </footer>
 
   <script src="script.js"></script>
